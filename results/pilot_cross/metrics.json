@@ -1,0 +1,71 @@
+[
+ {
+  "tag": "test",
+  "n": 264617,
+  "macro_f1": 0.9970803949067979,
+  "binary_f1": 0.9998166261553527,
+  "benign_fpr": 0.01124805552231662,
+  "per_class": [
+   [
+    1.0,
+    0.9996333195503093
+   ],
+   [
+    0.9887519444776833,
+    1.0
+   ],
+   [
+    0.9943441636582431,
+    0.9998166261553527
+   ],
+   [
+    8357.0,
+    256260.0
+   ]
+  ],
+  "train_seconds": 38.2521276473999,
+  "params": 107306,
+  "args": {
+   "data": "data/tables/pfcp.parquet",
+   "out": "results/pilot_cross",
+   "T": 128,
+   "epochs": 4,
+   "bs": 32,
+   "lr": 0.002,
+   "seed": 0,
+   "d_model": 64,
+   "layers": 2,
+   "no_trapezoid": false,
+   "no_complex": false,
+   "no_bcnorm": false,
+   "drop_num": "",
+   "test_data": "data/tables/5gad_pfcp.parquet",
+   "binary": true
+  }
+ },
+ {
+  "tag": "cross",
+  "n": 2874,
+  "macro_f1": 0.3337969401947149,
+  "binary_f1": 0.6675938803894298,
+  "benign_fpr": 1.0,
+  "per_class": [
+   [
+    0.0,
+    0.5010438413361169
+   ],
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    0.6675938803894298
+   ],
+   [
+    1434.0,
+    1440.0
+   ]
+  ]
+ }
+]

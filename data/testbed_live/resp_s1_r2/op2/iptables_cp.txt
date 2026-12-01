@@ -1,0 +1,5 @@
+-P INPUT ACCEPT
+-P FORWARD ACCEPT
+-P OUTPUT ACCEPT
+-A INPUT -s 10.10.2.21/32 -p sctp -j DROP
+-A INPUT -i lo -p tcp -m tcp --dport 7777 -m iprange ! --src-range 127.0.0.1-127.0.0.20 -j DROP

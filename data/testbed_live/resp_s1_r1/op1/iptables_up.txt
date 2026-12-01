@@ -1,0 +1,5 @@
+-P INPUT ACCEPT
+-P FORWARD ACCEPT
+-P OUTPUT ACCEPT
+-A INPUT -p udp -m udp --dport 8805 -m mac ! --mac-source 02:42:0a:0a:01:0a -j DROP
+-A INPUT -p udp -m udp --dport 8805 -m mac --mac-source 02:42:0a:0a:01:42 -j DROP

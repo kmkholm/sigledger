@@ -1,0 +1,331 @@
+epoch 0 loss 111.454 7s
+epoch 1 loss 13.109 12s
+epoch 2 loss 9.941 18s
+epoch 3 loss 9.102 24s
+epoch 4 loss 8.501 31s
+epoch 5 loss 8.218 38s
+epoch 6 loss 8.170 44s
+epoch 7 loss 8.027 49s
+epoch 8 loss 7.545 55s
+epoch 9 loss 7.611 61s
+epoch 10 loss 6.947 67s
+epoch 11 loss 6.571 72s
+epoch 12 loss 6.359 79s
+epoch 13 loss 6.237 85s
+epoch 14 loss 5.496 90s
+epoch 15 loss 4.621 95s
+epoch 16 loss 3.638 100s
+epoch 17 loss 2.670 106s
+epoch 18 loss 2.090 112s
+epoch 19 loss 1.896 117s
+[
+ {
+  "tag": "test",
+  "n": 74804,
+  "macro_f1": 0.7364155249968435,
+  "binary_f1": 0.9784438513652227,
+  "benign_fpr": 0.0021577901942011176,
+  "train_seconds": 116.99964666366577,
+  "params": 113137,
+  "args": {
+   "data": "data/tables/tb_main.parquet",
+   "out": "results/tb/blind_m3_s0",
+   "T": 128,
+   "epochs": 20,
+   "bs": 16,
+   "lr": 0.002,
+   "seed": 0,
+   "d_model": 64,
+   "layers": 2,
+   "no_trapezoid": false,
+   "no_complex": false,
+   "no_bcnorm": false,
+   "drop_num": "len_k,n_far,drop,dupl,forw_buff,seid0,cause_bad",
+   "test_data": "",
+   "binary": false
+  }
+ },
+ {
+  "tag": "val",
+  "n": 15806,
+  "macro_f1": 0.8087187608540112,
+  "binary_f1": 0.9856611789697292,
+  "benign_fpr": 0.0014120494889725659
+ }
+]
+epoch 0 loss 25.099 2s
+epoch 1 loss 8.967 2s
+epoch 2 loss 4.271 3s
+epoch 3 loss 3.581 4s
+epoch 4 loss 3.172 5s
+epoch 5 loss 3.163 6s
+epoch 6 loss 3.056 7s
+epoch 7 loss 2.964 8s
+epoch 8 loss 2.921 9s
+epoch 9 loss 2.859 10s
+epoch 10 loss 2.856 11s
+epoch 11 loss 2.756 12s
+epoch 12 loss 2.815 13s
+epoch 13 loss 2.594 14s
+epoch 14 loss 2.498 15s
+epoch 15 loss 2.444 15s
+epoch 16 loss 2.386 16s
+epoch 17 loss 2.332 17s
+epoch 18 loss 2.309 18s
+epoch 19 loss 2.281 19s
+[
+ {
+  "tag": "test",
+  "n": 13498,
+  "macro_f1": 0.6506779256179808,
+  "binary_f1": 0.9942987457240593,
+  "benign_fpr": 0.0007366482504604051,
+  "train_seconds": 18.83692216873169,
+  "params": 107822,
+  "args": {
+   "data": "data/tables/tb_n4only.parquet",
+   "out": "results/tb/blind_n4only_s0",
+   "T": 128,
+   "epochs": 20,
+   "bs": 16,
+   "lr": 0.002,
+   "seed": 0,
+   "d_model": 64,
+   "layers": 2,
+   "no_trapezoid": false,
+   "no_complex": false,
+   "no_bcnorm": false,
+   "drop_num": "len_k,n_far,drop,dupl,forw_buff,seid0,cause_bad",
+   "test_data": "",
+   "binary": false
+  }
+ },
+ {
+  "tag": "val",
+  "n": 2985,
+  "macro_f1": 0.6130831968139256,
+  "binary_f1": 0.9966159052453468,
+  "benign_fpr": 0.000835421888053467
+ }
+]
+epoch 0 loss 100.776 7s
+epoch 1 loss 13.575 11s
+epoch 2 loss 9.810 16s
+epoch 3 loss 8.683 21s
+epoch 4 loss 8.374 26s
+epoch 5 loss 8.216 32s
+epoch 6 loss 8.380 37s
+epoch 7 loss 8.339 42s
+epoch 8 loss 7.780 47s
+epoch 9 loss 7.276 52s
+epoch 10 loss 6.973 57s
+epoch 11 loss 6.825 62s
+epoch 12 loss 6.289 67s
+epoch 13 loss 5.759 72s
+epoch 14 loss 5.378 77s
+epoch 15 loss 4.600 82s
+epoch 16 loss 4.066 88s
+epoch 17 loss 3.640 93s
+epoch 18 loss 3.353 98s
+epoch 19 loss 3.226 103s
+[
+ {
+  "tag": "test",
+  "n": 74804,
+  "macro_f1": 0.7412189216467375,
+  "binary_f1": 0.9802834257547751,
+  "benign_fpr": 0.0020006001800540163,
+  "train_seconds": 103.23067831993103,
+  "params": 113137,
+  "args": {
+   "data": "data/tables/tb_main.parquet",
+   "out": "results/tb/blind_m3_s1",
+   "T": 128,
+   "epochs": 20,
+   "bs": 16,
+   "lr": 0.002,
+   "seed": 1,
+   "d_model": 64,
+   "layers": 2,
+   "no_trapezoid": false,
+   "no_complex": false,
+   "no_bcnorm": false,
+   "drop_num": "len_k,n_far,drop,dupl,forw_buff,seid0,cause_bad",
+   "test_data": "",
+   "binary": false
+  }
+ },
+ {
+  "tag": "val",
+  "n": 15806,
+  "macro_f1": 0.8053479194003333,
+  "binary_f1": 0.9882978723404255,
+  "benign_fpr": 0.00114308768154922
+ }
+]
+epoch 0 loss 26.298 2s
+epoch 1 loss 7.275 3s
+epoch 2 loss 3.755 3s
+epoch 3 loss 3.483 4s
+epoch 4 loss 3.332 5s
+epoch 5 loss 3.137 6s
+epoch 6 loss 3.112 8s
+epoch 7 loss 3.076 9s
+epoch 8 loss 2.974 9s
+epoch 9 loss 2.887 10s
+epoch 10 loss 2.847 11s
+epoch 11 loss 2.811 12s
+epoch 12 loss 2.652 13s
+epoch 13 loss 2.443 14s
+epoch 14 loss 2.291 15s
+epoch 15 loss 2.256 15s
+epoch 16 loss 2.103 16s
+epoch 17 loss 1.970 17s
+epoch 18 loss 1.885 18s
+epoch 19 loss 1.865 19s
+[
+ {
+  "tag": "test",
+  "n": 13498,
+  "macro_f1": 0.618236877776921,
+  "binary_f1": 0.99260663507109,
+  "benign_fpr": 0.0017495395948434623,
+  "train_seconds": 18.87013339996338,
+  "params": 107822,
+  "args": {
+   "data": "data/tables/tb_n4only.parquet",
+   "out": "results/tb/blind_n4only_s1",
+   "T": 128,
+   "epochs": 20,
+   "bs": 16,
+   "lr": 0.002,
+   "seed": 1,
+   "d_model": 64,
+   "layers": 2,
+   "no_trapezoid": false,
+   "no_complex": false,
+   "no_bcnorm": false,
+   "drop_num": "len_k,n_far,drop,dupl,forw_buff,seid0,cause_bad",
+   "test_data": "",
+   "binary": false
+  }
+ },
+ {
+  "tag": "val",
+  "n": 2985,
+  "macro_f1": 0.6678372638299036,
+  "binary_f1": 0.9949152542372881,
+  "benign_fpr": 0.000835421888053467
+ }
+]
+epoch 0 loss 101.935 6s
+epoch 1 loss 13.291 11s
+epoch 2 loss 10.067 15s
+epoch 3 loss 8.781 20s
+epoch 4 loss 8.877 26s
+epoch 5 loss 8.089 31s
+epoch 6 loss 8.342 36s
+epoch 7 loss 7.927 41s
+epoch 8 loss 7.836 46s
+epoch 9 loss 7.605 52s
+epoch 10 loss 7.247 57s
+epoch 11 loss 7.453 63s
+epoch 12 loss 6.517 67s
+epoch 13 loss 6.239 72s
+epoch 14 loss 5.630 77s
+epoch 15 loss 5.504 83s
+epoch 16 loss 4.394 88s
+epoch 17 loss 3.823 92s
+epoch 18 loss 3.259 97s
+epoch 19 loss 3.050 101s
+[
+ {
+  "tag": "test",
+  "n": 74804,
+  "macro_f1": 0.7741740788423117,
+  "binary_f1": 0.9799856307092272,
+  "benign_fpr": 0.0020577601851984166,
+  "train_seconds": 101.47373127937317,
+  "params": 113137,
+  "args": {
+   "data": "data/tables/tb_main.parquet",
+   "out": "results/tb/blind_m3_s2",
+   "T": 128,
+   "epochs": 20,
+   "bs": 16,
+   "lr": 0.002,
+   "seed": 2,
+   "d_model": 64,
+   "layers": 2,
+   "no_trapezoid": false,
+   "no_complex": false,
+   "no_bcnorm": false,
+   "drop_num": "len_k,n_far,drop,dupl,forw_buff,seid0,cause_bad",
+   "test_data": "",
+   "binary": false
+  }
+ },
+ {
+  "tag": "val",
+  "n": 15806,
+  "macro_f1": 0.8039484545469425,
+  "binary_f1": 0.9909333333333333,
+  "benign_fpr": 0.0008068854222700376
+ }
+]
+epoch 0 loss 28.375 2s
+epoch 1 loss 7.745 2s
+epoch 2 loss 3.764 3s
+epoch 3 loss 3.481 4s
+epoch 4 loss 3.446 5s
+epoch 5 loss 3.342 6s
+epoch 6 loss 3.049 7s
+epoch 7 loss 3.038 8s
+epoch 8 loss 2.909 9s
+epoch 9 loss 2.872 9s
+epoch 10 loss 2.824 10s
+epoch 11 loss 2.771 11s
+epoch 12 loss 2.520 11s
+epoch 13 loss 2.365 12s
+epoch 14 loss 2.115 13s
+epoch 15 loss 1.890 14s
+epoch 16 loss 1.731 14s
+epoch 17 loss 1.620 15s
+epoch 18 loss 1.563 15s
+epoch 19 loss 1.519 16s
+[
+ {
+  "tag": "test",
+  "n": 13498,
+  "macro_f1": 0.6581205093386303,
+  "binary_f1": 0.9908883826879271,
+  "benign_fpr": 0.001841620626151013,
+  "train_seconds": 16.096858024597168,
+  "params": 107822,
+  "args": {
+   "data": "data/tables/tb_n4only.parquet",
+   "out": "results/tb/blind_n4only_s2",
+   "T": 128,
+   "epochs": 20,
+   "bs": 16,
+   "lr": 0.002,
+   "seed": 2,
+   "d_model": 64,
+   "layers": 2,
+   "no_trapezoid": false,
+   "no_complex": false,
+   "no_bcnorm": false,
+   "drop_num": "len_k,n_far,drop,dupl,forw_buff,seid0,cause_bad",
+   "test_data": "",
+   "binary": false
+  }
+ },
+ {
+  "tag": "val",
+  "n": 2985,
+  "macro_f1": 0.6924816239781398,
+  "binary_f1": 0.995766299745978,
+  "benign_fpr": 0.000835421888053467
+ }
+]
+GRID_BLIND_DONE

@@ -1,0 +1,59 @@
+{
+ "threshold": 0.8068901896476746,
+ "target_fpr": 0.001,
+ "benign_msg_fpr": 0.0018867924528301887,
+ "false_alerts_per_hour": 19.400555512162526,
+ "hours": 0.5154491578208076,
+ "episodes": 75,
+ "episode_recall": 0.9733333333333334,
+ "per_kind": {
+  "del": {
+   "n": 16,
+   "recall": 0.875,
+   "median_delay_s": 0.0,
+   "median_delay_msgs": 0.0
+  },
+  "est_flood": {
+   "n": 5,
+   "recall": 1.0,
+   "median_delay_s": 0.0,
+   "median_delay_msgs": 0.0
+  },
+  "mod_buff": {
+   "n": 16,
+   "recall": 1.0,
+   "median_delay_s": 0.0,
+   "median_delay_msgs": 0.0
+  },
+  "mod_drop": {
+   "n": 11,
+   "recall": 1.0,
+   "median_delay_s": 0.0,
+   "median_delay_msgs": 0.0
+  },
+  "mod_dupl": {
+   "n": 10,
+   "recall": 1.0,
+   "median_delay_s": 0.0,
+   "median_delay_msgs": 0.0
+  },
+  "ngap_flood": {
+   "n": 6,
+   "recall": 1.0,
+   "median_delay_s": 0.0,
+   "median_delay_msgs": 0.0
+  },
+  "sbi_fakenf": {
+   "n": 6,
+   "recall": 1.0,
+   "median_delay_s": 0.0,
+   "median_delay_msgs": 0.0
+  },
+  "sbi_recon": {
+   "n": 5,
+   "recall": 1.0,
+   "median_delay_s": 0.0,
+   "median_delay_msgs": 0.0
+  }
+ }
+}

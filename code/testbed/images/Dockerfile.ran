@@ -1,0 +1,7 @@
+# SigLedger RAN image: UERANSIM 3.2.6 + python3 workload driver
+FROM gradiant/ueransim:3.2.6
+USER root
+ENV DEBIAN_FRONTEND=noninteractive
+RUN apt-get update && apt-get install -y --no-install-recommends python3 iproute2 iputils-ping procps \
+ && rm -rf /var/lib/apt/lists/*
+ENTRYPOINT []

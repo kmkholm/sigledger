@@ -1,0 +1,10 @@
+# SigLedger core image: Open5GS 2.7.2 + iptables/iproute2/curl (Debian 11 archive mirrors)
+FROM gradiant/open5gs:2.7.2
+USER root
+ENV DEBIAN_FRONTEND=noninteractive
+RUN sed -i 's|deb.debian.org/debian-security|archive.debian.org/debian-security|; s|deb.debian.org/debian |archive.debian.org/debian |' /etc/apt/sources.list \
+ && sed -i '/bullseye-updates/d' /etc/apt/sources.list \
+ && apt-get -o Acquire::Check-Valid-Until=false update && apt-get install -y --no-install-recommends \
+      iproute2 iptables curl procps iputils-ping tcpdump \
+ && rm -rf /var/lib/apt/lists/*
+ENTRYPOINT []

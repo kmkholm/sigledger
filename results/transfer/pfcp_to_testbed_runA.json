@@ -1,0 +1,14 @@
+{
+ "model": "../results/pfcp/m3_s0",
+ "table": "data/tables/tb_runA.parquet",
+ "runs": {},
+ "benign_fpr_all": 0.6489158716392021,
+ "genuine_session_requests": 2442,
+ "genuine_session_requests_flagged": 1785,
+ "per_token_flag_rate": {
+  "PFCP:50:u": 0.20659340659340658,
+  "PFCP:52:u": 0.8170961659333752,
+  "PFCP:54:u": 0.9873737373737373
+ },
+ "attack_recall": 0.9757688723205965
+}

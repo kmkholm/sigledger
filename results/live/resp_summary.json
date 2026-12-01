@@ -1,0 +1,53 @@
+{
+ "answered_op2_by_share": {
+  "0": {
+   "del": 2.67,
+   "est_flood": 34.0,
+   "mod_buff": 0.0,
+   "mod_drop": 0.0,
+   "ngap_flood": 1.0,
+   "sbi_recon": 3.0
+  },
+  "1": {
+   "del": 0.0,
+   "est_flood": 0.0,
+   "mod_buff": 0.0,
+   "mod_drop": 0.0,
+   "ngap_flood": 0.33,
+   "sbi_recon": 0.0
+  }
+ },
+ "answered_op2_total": {
+  "0": {
+   "1": 8,
+   "2": 8,
+   "3": 106
+  },
+  "1": {
+   "1": 0,
+   "2": 1,
+   "3": 0
+  }
+ },
+ "answered_op1_total": {
+  "0": {
+   "1": 7,
+   "2": 7,
+   "3": 105
+  },
+  "1": {
+   "1": 101,
+   "2": 3,
+   "3": 5
+  }
+ },
+ "latency_median_s": {
+  "d_detect": 1.111,
+  "d_commit": 2.065,
+  "d_event": -0.0,
+  "d_enforce": 0.299,
+  "d_total": 3.534
+ },
+ "n_alerts": 53,
+ "n_quarantined": 53
+}

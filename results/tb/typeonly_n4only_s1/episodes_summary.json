@@ -1,0 +1,41 @@
+{
+ "threshold": 0.9955516457557678,
+ "target_fpr": 0.001,
+ "benign_msg_fpr": 0.0008287292817679558,
+ "false_alerts_per_hour": 2.889773376067929,
+ "hours": 1.038143691420555,
+ "episodes": 118,
+ "episode_recall": 0.0847457627118644,
+ "per_kind": {
+  "del": {
+   "n": 33,
+   "recall": 0.0,
+   "median_delay_s": NaN,
+   "median_delay_msgs": NaN
+  },
+  "est_flood": {
+   "n": 10,
+   "recall": 1.0,
+   "median_delay_s": 0.858078122138977,
+   "median_delay_msgs": 4.0
+  },
+  "mod_buff": {
+   "n": 31,
+   "recall": 0.0,
+   "median_delay_s": NaN,
+   "median_delay_msgs": NaN
+  },
+  "mod_drop": {
+   "n": 22,
+   "recall": 0.0,
+   "median_delay_s": NaN,
+   "median_delay_msgs": NaN
+  },
+  "mod_dupl": {
+   "n": 22,
+   "recall": 0.0,
+   "median_delay_s": NaN,
+   "median_delay_msgs": NaN
+  }
+ }
+}

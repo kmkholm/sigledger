@@ -1,0 +1,5 @@
+# SigLedger attacker image: scapy (PFCP crafting) + curl
+FROM python:3.11-slim
+RUN apt-get update && apt-get install -y --no-install-recommends iproute2 tcpdump curl \
+ && rm -rf /var/lib/apt/lists/* && pip install --no-cache-dir scapy==2.6.1
+ENTRYPOINT []

@@ -1,0 +1,11 @@
+stat seen=1128 scored=1096 unk=0 (0.0000) top_unk={}
+stat seen=2154 scored=2094 unk=0 (0.0000) top_unk={}
+stat seen=3192 scored=3084 unk=0 (0.0000) top_unk={}
+stat seen=4473 scored=4352 unk=0 (0.0000) top_unk={}
+stat seen=5944 scored=5826 unk=1 (0.0002) top_unk={'NGAP:15:I': 1}
+stat seen=7407 scored=7277 unk=1 (0.0001) top_unk={'NGAP:15:I': 1}
+stat seen=8896 scored=8754 unk=1 (0.0001) top_unk={'NGAP:15:I': 1}
+stat seen=10285 scored=10136 unk=1 (0.0001) top_unk={'NGAP:15:I': 1}
+stat seen=11856 scored=11702 unk=1 (0.0001) top_unk={'NGAP:15:I': 1}
+stat seen=13284 scored=13125 unk=1 (0.0001) top_unk={'NGAP:15:I': 1}
+stat seen=14365 scored=14206 unk=1 (0.0001) top_unk={'NGAP:15:I': 1}

@@ -1,0 +1,55 @@
+epoch 0 loss 111.454 8s
+epoch 1 loss 13.109 13s
+epoch 2 loss 9.941 18s
+epoch 3 loss 9.102 23s
+epoch 4 loss 8.501 28s
+epoch 5 loss 8.218 33s
+epoch 6 loss 8.170 38s
+epoch 7 loss 8.027 44s
+epoch 8 loss 7.545 48s
+epoch 9 loss 7.611 53s
+epoch 10 loss 6.947 57s
+epoch 11 loss 6.571 61s
+epoch 12 loss 6.359 65s
+epoch 13 loss 6.237 70s
+epoch 14 loss 5.496 74s
+epoch 15 loss 4.621 79s
+epoch 16 loss 3.638 83s
+epoch 17 loss 2.670 87s
+epoch 18 loss 2.090 91s
+epoch 19 loss 1.896 96s
+[
+ {
+  "tag": "test",
+  "n": 74804,
+  "macro_f1": 0.7364155249968435,
+  "binary_f1": 0.9784438513652227,
+  "benign_fpr": 0.0021577901942011176,
+  "train_seconds": 96.21514534950256,
+  "params": 113137,
+  "args": {
+   "data": "data/tables/tb_main.parquet",
+   "out": "../results/tbpilot/blind_m3_s0",
+   "T": 128,
+   "epochs": 20,
+   "bs": 16,
+   "lr": 0.002,
+   "seed": 0,
+   "d_model": 64,
+   "layers": 2,
+   "no_trapezoid": false,
+   "no_complex": false,
+   "no_bcnorm": false,
+   "drop_num": "len_k,n_far,drop,dupl,forw_buff,seid0,cause_bad",
+   "test_data": "",
+   "binary": false
+  }
+ },
+ {
+  "tag": "val",
+  "n": 15806,
+  "macro_f1": 0.8087187608540112,
+  "binary_f1": 0.9856611789697292,
+  "benign_fpr": 0.0014120494889725659
+ }
+]
